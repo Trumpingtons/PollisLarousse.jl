@@ -1,14 +1,14 @@
 [larousse]
-git-tree-sha1 = "677ba158fb14b8df36cbcb32c5b7e28d120e0cca"
+git-tree-sha1 = "2fd3fd5fd2b46b314feef98da439ed030ad317c3"
 
     [[larousse.download]]
-    sha256 = "15ab06acc564c48073528548504d6b323d7ac31ac4553c9c300afa874b37242c"
-    url = "https://github.com/Trumpingtons/PollisLarousse.jl/releases/download/2026-11-26/larousse-index-2026-11-26.tar.gz"
+    sha256 = "0772f466ec3612a45967bcbe3a527aa6e9254be54680972651d1b1cc9e79ea0d"
+    url = "https://github.com/Trumpingtons/PollisLarousse.jl/releases/download/2026-11-27/larousse-index-2026-11-27.tar.gz"
 
 [larousse_texts]
-git-tree-sha1 = "69f476fb000a592f5c5a2d9805840709f28f20ff"
+git-tree-sha1 = "d66fd9980a8a8db67749e14eb160f5512ce9a1b6"
 lazy = true
 
     [[larousse_texts.download]]
-    sha256 = "5afe4a7c79d5881ac164ef5f599a41664b78a799609a9fc37121a3a5121633e0"
-    url = "https://github.com/Trumpingtons/PollisLarousse.jl/releases/download/2026-11-26/larousse-texts-2026-11-26.tar.gz"
+    sha256 = "b6ecb28908cddb5fc180afb75e53e29216c7c2edc479b96d58c29aff7ad338a7"
+    url = "https://github.com/Trumpingtons/PollisLarousse.jl/releases/download/2026-11-27/larousse-texts-2026-11-27.tar.gz"
